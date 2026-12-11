@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Like the Moon 🌙</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="hearts-bg" aria-hidden="true"></div>
+
+  <!-- PAGE 1: Accept / Reject Gate (Photo 1: cover.jpg) -->
+  <main id="pageOne" class="page-shell narrow">
+    <section class="glass-card">
+      <span class="badge">🌙 For You</span>
+
+      <div class="cover-photo-wrap">
+        <div class="photo-box">
+          <img src="cover.jpg" alt="You" />
+          <div class="photo-placeholder">
+            <span class="ph-icon">🌙</span>
+            <span><strong>cover.jpg</strong></span>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="hero-title">Like the Moon</h1>
+      <p class="subtitle">
+        I don’t know much about you yet — only your eyes. I made this small page for you.
+      </p>
+
+      <div class="btn-row">
+        <button id="acceptBtn" class="btn btn-accept" type="button">
+          Accept ✨
+        </button>
+        <button id="rejectBtn" class="btn btn-reject" type="button">
+          Reject
+        </button>
+      </div>
+
+      <!-- Shown only when Reject is clicked; never opens Page 2 -->
+      <div id="rejectMessage" class="reject-message" role="status" aria-live="polite">
+        <div class="like-text">I like you ❤️</div>
+        <p id="rejectNote" class="like-note">
+          Just wanted to tell you — I like you.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- PAGE 2: Single smooth scrolling page -->
+  <main id="pageTwo" class="page-shell story-stack is-hidden">
+
+    <!-- Section 1: What I Noticed -->
+    <section class="glass-card reveal">
+      <span class="badge">✨ Quietly Noticed</span>
+      <h1 class="hero-title">What I Noticed</h1>
+      <p class="subtitle">Tap a card.</p>
+      <div class="scroll-hint">Scroll down gently ↓</div>
+
+      <div class="reasons-grid">
+        <div class="reason-card reveal reveal-delay-1" tabindex="0">
+          <div class="reason-inner">
+            <div class="reason-front">
+              <h3 class="serif" style="font-size: 1.6rem;">Your Eyes</h3>
+              <span class="tap-hint">Tap</span>
+            </div>
+            <div class="reason-back">
+              <p>The first thing I noticed about you.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reason-card reveal reveal-delay-2" tabindex="0">
+          <div class="reason-inner">
+            <div class="reason-front">
+              <h3 class="serif" style="font-size: 1.6rem;">Like the Moon</h3>
+              <span class="tap-hint">Tap</span>
+            </div>
+            <div class="reason-back">
+              <p>Calm, bright, and noticed from afar.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reason-card reveal reveal-delay-3" tabindex="0">
+          <div class="reason-inner">
+            <div class="reason-front">
+              <h3 class="serif" style="font-size: 1.6rem;">Your Vibe</h3>
+              <span class="tap-hint">Tap</span>
+            </div>
+            <div class="reason-back">
+              <p>Simple and naturally stands out.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reason-card reveal reveal-delay-4" tabindex="0">
+          <div class="reason-inner">
+            <div class="reason-front">
+              <h3 class="serif" style="font-size: 1.6rem;">One Wish</h3>
+              <span class="tap-hint">Tap</span>
+            </div>
+            <div class="reason-back">
+              <p>Hope we get to talk a little sometime.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Small Note + Photo 2 right after the letter -->
+    <section class="glass-card reveal">
+      <span class="badge">💌 Small Note</span>
+      <h2 class="hero-title">A Small Note</h2>
+      <p class="subtitle">Tap to open.</p>
+
+      <div class="envelope-stage">
+        <div id="sealedBox" class="sealed-box" role="button" tabindex="0">
+          <div class="wax-seal">❤</div>
+          <h3 class="serif" style="font-size: 1.8rem; color: var(--primary-deep);">
+            Open Note
+          </h3>
+        </div>
+
+        <article id="letterPaper" class="letter-paper">
+          <p>Hey,</p>
+          <p>
+            We don’t really know each other well yet. I mostly know your eyes, and to me
+            you feel like the moon — quiet and hard to forget.
+          </p>
+          <p>
+            No pressure at all. I just wanted you to know I like you, and I’d be glad to
+            know you a little more sometime.
+          </p>
+          <div class="letter-signature">— Me 🌙</div>
+
+          <div class="polaroid letter-single-photo" data-caption="Like the moon">
+            <div class="photo-box">
+              <img src="photo1.jpg" alt="Like the moon" />
+              <div class="photo-placeholder">
+                <span class="ph-icon">🌙</span>
+                <span>Add <strong>photo1.jpg</strong></span>
+              </div>
+            </div>
+            <h3 class="polaroid-caption">Like the moon</h3>
+            <p class="polaroid-date">Tap to zoom</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 3: Ending -->
+    <section class="glass-card reveal">
+      <span class="badge">🌙 End</span>
+      <h2 class="hero-title">Just Wanted You To Know</h2>
+      <p class="subtitle">That’s all. Smile if you liked it. 🌙✨</p>
+
+      <div class="btn-row">
+        <button id="celebrateBtn" class="btn btn-accept" type="button">
+          Smile ✨
+        </button>
+        <button id="replayBtn" class="btn btn-reject" type="button">
+          Replay ↺
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <div class="lightbox-content">
+      <button id="lightboxClose" class="lightbox-close" type="button" aria-label="Close">&times;</button>
+      <img id="lightboxImg" src="" alt="Preview" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
